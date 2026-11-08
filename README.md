@@ -497,6 +497,7 @@ to the solution in this repository.
 | [1239. Maximum Length of a Concatenated String with Unique Characters][lc1239]                | 🟠 Medium  | [![python](res/py.png)][lc1239py]                                                                     |
 | [1254. Number of Closed Islands][lc1254]                                                      | 🟠 Medium  | [![rust](res/rs.png)][lc1254rs]                                                                       |
 | [1266. Minimum Time Visiting All Points][lc1266]                                              | 🟢 Easy    | [![rust](res/rs.png)][lc1266rs]                                                                       |
+| [1267. Count Servers that Communicate][lc1267]                                                | 🟠 Medium  | [![rust](res/rs.png)][lc1267rs]                                                                       |
 | [1268. Search Suggestions System][lc1268]                                                     | 🟠 Medium  | [![python](res/py.png)][lc1268py]                                                                     |
 | [1269. Number of Ways to Stay in the Same Place After Some Steps][lc1269]                     | 🟠 Medium  | [![rust](res/rs.png)][lc1269rs]                                                                       |
 | [1277. Count Square Submatrices with All Ones][lc1277]                                        | 🟠 Medium  | [![rust](res/rs.png)][lc1277rs]                                                                       |
@@ -1903,6 +1904,8 @@ to the solution in this repository.
 [lc1254rs]: leetcode/number-of-closed-islands.rs
 [lc1266]: https://leetcode.com/problems/minimum-time-visiting-all-points/
 [lc1266rs]: leetcode/minimum-time-visiting-all-points.rs
+[lc1267]: https://leetcode.com/problems/count-servers-that-communicate/
+[lc1267rs]: leetcode/problems/count-servers-that-communicate.rs
 [lc1268]: https://leetcode.com/problems/search-suggestions-system/
 [lc1268py]: leetcode/search-suggestions-system.py
 [lc1269]: https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/
