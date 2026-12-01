@@ -28,3 +28,7 @@ pico-args = "0.5.0"
 tinyjson = "2.5.1"
 
 # Solution dependencies
+rustc-hash = "2.1.3"
+
+[dev-dependencies]
+rstest = "0.29.1"
